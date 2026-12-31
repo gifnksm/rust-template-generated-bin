@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "archive-name": "rust-template-generated-bin",
+  "dist-packages": [{ "name": "rust-template-generated-bin", "build-args": [] }],
+  "include": ["README.md", "LICENSE-APACHE", "LICENSE-MIT"],
+  "post-build": ["./scripts/dist-post-build"]
+}
